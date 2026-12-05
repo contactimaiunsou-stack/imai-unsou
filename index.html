@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>今井運送株式会社 | 岐阜県多治見市の一般貨物運送</title>
+  <meta name="description" content="今井運送株式会社は、岐阜県多治見市を拠点に一般貨物自動車運送事業を展開しています。">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header"><div class="header-inner">
+<a href="index.html" class="logo"><span class="logo-main">今井運送株式会社</span><span class="logo-sub">IMAI TRANSPORT</span></a>
+<button class="menu-toggle" id="menuToggle" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="globalNav"><span></span><span></span><span></span></button>
+<nav class="nav" id="globalNav"><ul><li><a href="#business">事業内容</a></li><li><a href="#vehicles">車両紹介</a></li><li><a href="#company">会社案内</a></li><li><a href="#recruit">採用情報</a></li><li><a href="#contact">お問い合わせ</a></li></ul></nav>
+</div></header>
+<main>
+<section class="hero"><div class="hero-content"><p class="hero-label">岐阜県多治見市から、確かな輸送を。</p><h1>確かな輸送で、<br>地域と未来をつなぐ。</h1><p class="hero-text">今井運送株式会社は、岐阜県多治見市を拠点に、一般貨物輸送を中心とした運送事業を展開しています。</p><div class="hero-buttons"><a href="#contact" class="btn btn-primary">お問い合わせ</a><a href="#business" class="btn btn-outline">事業内容を見る</a></div></div></section>
+<section id="business" class="section business"><div class="container"><p class="section-en">SERVICE</p><h2>事業内容</h2><p class="section-description">輸送を通じて、お客様の事業と地域を支えます。</p><div class="service-box"><h3>一般貨物自動車運送事業</h3><p>今井運送株式会社は、岐阜県多治見市を拠点に、一般貨物輸送を中心とした運送事業を展開しています。</p></div></div></section>
+<section id="vehicles" class="section vehicles"><div class="container"><p class="section-en">VEHICLES</p><h2>車両紹介</h2><p class="section-description">多様な輸送ニーズに対応する車両を保有しています。</p><div class="vehicle-area"><div class="vehicle-card"><div class="vehicle-image">車両写真</div><h3>大型車両</h3></div><div class="vehicle-card"><div class="vehicle-image">車両写真</div><h3>ダンプ車両</h3></div><div class="vehicle-card"><div class="vehicle-image">車両写真</div><h3>その他車両</h3></div></div></div></section>
+<section class="section about"><div class="container"><p class="section-en">ABOUT US</p><h2>運ぶだけではない。<br>信頼も、一緒に届ける。</h2><p>一つひとつの輸送を大切にし、お客様から信頼される運送会社を目指します。</p></div></section>
+<section id="company" class="section company"><div class="container"><p class="section-en">COMPANY</p><h2>会社案内</h2><table class="company-table"><tbody><tr><th>会社名</th><td>今井運送株式会社</td></tr><tr><th>本社所在地</th><td>岐阜県多治見市滝呂町9丁目152番地60</td></tr><tr><th>代表番号</th><td><a href="tel:0572250655">0572-25-0655</a></td></tr><tr><th>事業内容</th><td>一般貨物自動車運送事業</td></tr></tbody></table></div></section>
+<section id="recruit" class="section recruit"><div class="container"><p class="section-en">RECRUIT</p><h2>採用情報</h2><p>今井運送株式会社では、一緒に働く仲間を募集しています。</p><a href="#" class="btn btn-primary">採用情報を見る</a></div></section>
+<section id="contact" class="contact"><div class="container"><p class="section-en">CONTACT</p><h2>輸送に関するお問い合わせ</h2><p>輸送のご相談・ご依頼など、お気軽にお問い合わせください。</p><a href="tel:0572250655" class="contact-tel">TEL 0572-25-0655</a></div></section>
+</main>
+<footer class="footer"><div class="container"><div class="footer-company"><strong>今井運送株式会社</strong><p>岐阜県多治見市滝呂町9丁目152番地60</p><p>TEL 0572-25-0655</p></div><p class="copyright">&copy; 今井運送株式会社 All Rights Reserved.</p></div></footer>
+<script>
+const menuToggle=document.getElementById('menuToggle');const globalNav=document.getElementById('globalNav');const menuLinks=globalNav.querySelectorAll('a');
+function closeMenu(){globalNav.classList.remove('active');menuToggle.classList.remove('active');menuToggle.setAttribute('aria-expanded','false');menuToggle.setAttribute('aria-label','メニューを開く');}
+menuToggle.addEventListener('click',function(){const isOpen=globalNav.classList.toggle('active');menuToggle.classList.toggle('active',isOpen);menuToggle.setAttribute('aria-expanded',String(isOpen));menuToggle.setAttribute('aria-label',isOpen?'メニューを閉じる':'メニューを開く');});
+menuLinks.forEach(function(link){link.addEventListener('click',closeMenu);});window.addEventListener('resize',function(){if(window.innerWidth>900){closeMenu();}});
+</script>
+</body></html>
